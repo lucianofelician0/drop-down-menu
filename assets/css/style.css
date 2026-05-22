@@ -15,57 +15,41 @@ body{
     align-items: center;
     justify-content: space-evenly;
 }
-
 /* Estilização do logotipo */
-
-
 .logo-titulo{
     color: white;
-    
 }
 .logo-span{
     color: rgb(40, 205, 247);
 }
-
-
 /*  FIM DA ESTILIZAÇÃO */
-
-
 /* ESTILIZAÇÃO DO NAVBAR */
 
 .navbar{
     border-radius: 10px;
-   
     background-color: black;
-   
 }
 
 .menu{
-    
     list-style-type: none;
 }
 .menu li{
     display: inline-block;
-
 }
 .menu li a{
     display: inline-block;
     text-decoration: none;
     padding: 10px 20px;
     color: white;
-
 }
 
 .menu li a:hover{
     border-radius: 10px;
     background-color: blue;
 }
-
 /*  FIM DA ESTILIZAÇÃO DO NAVBAR */
 
 /*  ESTILIZAÇÃO DO MENU DROPDOWN */
-
-
 
 .dropdown-menu{
     position: relative;
